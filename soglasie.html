@@ -50,14 +50,34 @@
 </head>
 <body>
   <a class="skip-link" href="#main">Перейти к содержанию</a>
-  <header class="site-header">
+    <header class="site-header">
     <div class="container header-inner">
       <a class="logo" href="/" aria-label="МаркДев — на главную">
         <img src="/assets/logo.svg" width="32" height="32" alt="">
         <span class="logo-name">МаркДев</span>
       </a>
+      <nav class="nav" id="site-nav" aria-label="Основная навигация">
+        <a class="nav-featured" href="/avtomatizaciya-sklada/">Склад</a>
+        <details class="nav-drop">
+          <summary>Направления</summary>
+          <div class="nav-drop-list">
+            <a href="/avtomatizaciya-sklada/">Автоматизация склада <small>Основное направление, МаркСклад</small></a>
+            <a href="/crm-na-zakaz/">CRM на заказ <small>И отраслевые решения</small></a>
+            <a href="/vnedrenie-1s/">Внедрение 1С <small>И интеграция с CRM</small></a>
+            <a href="/dokumentooborot/">Документооборот <small>Согласования, архив, ЭДО</small></a>
+            <a href="/mobilnye-prilozheniya/">Мобильные приложения <small>iOS и Android, связка с вашей системой</small></a>
+          </div>
+        </details>
+        <a href="/kak-rabotaem">Как работаем</a>
+        <a href="/blog/">Блог</a>
+        <a href="/kontakty">Контакты</a>
+      </nav>
       <div class="header-cta">
+        <a class="header-phone" href="tel:+79853318605">+7&nbsp;985&nbsp;331&#8209;86&#8209;05</a>
         <a class="btn btn-primary" href="/kontakty">Обсудить задачу</a>
+        <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Открыть меню">
+          <span></span>
+        </button>
       </div>
     </div>
   </header>
@@ -98,7 +118,7 @@
       <p class="legal-nav"><a href="/">← На главную</a><a href="/privacy.html">Политика обработки персональных данных</a><a href="/soglasie.html">Согласие на обработку персональных данных</a></p>
     </div>
   </main>
-  <footer class="site-footer">
+    <footer class="site-footer">
     <div class="container footer-bottom" style="margin-top:0;border:0;padding-top:0">
       <span>© 2026 МаркДев</span>
       <span class="footer-legal"><a href="/privacy.html">Политика обработки ПД</a><a href="/soglasie.html">Согласие на обработку ПД</a><a href="tel:+79853318605">+7&nbsp;985&nbsp;331&#8209;86&#8209;05</a><a href="mailto:info@marktechdev.ru">info@marktechdev.ru</a></span>
