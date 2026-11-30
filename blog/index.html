@@ -68,6 +68,12 @@
         "position": 4,
         "url": "https://marktechdev.ru/blog/stoimost-vnedreniya-crm/",
         "name": "Стоимость внедрения CRM: из чего складывается и как её оценить"
+      },
+      {
+        "@type": "ListItem",
+        "position": 5,
+        "url": "https://marktechdev.ru/blog/soglasovanie-dogovorov/",
+        "name": "Согласование договоров: где бизнес теряет время и как его автоматизировать"
       }
     ]
   }
@@ -131,19 +137,25 @@
 <body>
   <a class="skip-link" href="#main">Перейти к содержанию</a>
 
-  <header class="site-header">
+    <header class="site-header">
     <div class="container header-inner">
       <a class="logo" href="/" aria-label="МаркДев — на главную">
         <img src="/assets/logo.svg" width="32" height="32" alt="">
         <span class="logo-name">МаркДев</span>
       </a>
       <nav class="nav" id="site-nav" aria-label="Основная навигация">
-        <a class="nav-featured" href="/avtomatizaciya-sklada/">Автоматизация склада</a>
-        <a href="/uslugi">Услуги</a>
+        <a class="nav-featured" href="/avtomatizaciya-sklada/">Склад</a>
+        <details class="nav-drop">
+          <summary>Направления</summary>
+          <div class="nav-drop-list">
+            <a href="/avtomatizaciya-sklada/">Автоматизация склада <small>Основное направление, МаркСклад</small></a>
+            <a href="/crm-na-zakaz/">CRM на заказ <small>И отраслевые решения</small></a>
+            <a href="/vnedrenie-1s/">Внедрение 1С <small>И интеграция с CRM</small></a>
+            <a href="/dokumentooborot/">Документооборот <small>Согласования, архив, ЭДО</small></a>
+            <a href="/mobilnye-prilozheniya/">Мобильные приложения <small>iOS и Android, связка с вашей системой</small></a>
+          </div>
+        </details>
         <a href="/kak-rabotaem">Как работаем</a>
-        <a href="/preimushchestva">Преимущества</a>
-        <a href="/tehnologii">Технологии</a>
-        <a href="/voprosy">Вопросы</a>
         <a href="/blog/" aria-current="page">Блог</a>
         <a href="/kontakty">Контакты</a>
       </nav>
@@ -169,6 +181,15 @@
         <p class="lead">Практические статьи о том, как компаниям наводить порядок в процессах: чем СЭД отличается от ЭДО, как связать CRM с 1С и когда своя система выгоднее готовой. Без выдуманных кейсов и без прайса в тексте.</p>
       </header>
       <div class="blog-list">
+        <a class="blog-card" href="/blog/soglasovanie-dogovorov/">
+          <div class="blog-card-meta">
+            <time datetime="2026-11-30">30 ноября 2026</time>
+            <span>8 мин чтения</span>
+          </div>
+          <h2>Согласование договоров: где бизнес теряет время и как его автоматизировать</h2>
+          <p class="lead">Семь мест, где застревает договор, — от «у кого сейчас документ» до поиска после подписания, — как оценить эти потери у себя и что даёт автоматизация маршрута.</p>
+          <div class="blog-card-more">Читать статью →</div>
+        </a>
         <a class="blog-card" href="/blog/stoimost-vnedreniya-crm/">
           <div class="blog-card-meta">
             <time datetime="2026-11-23">23 ноября 2026</time>
@@ -209,7 +230,7 @@
     </div>
   </main>
 
-  <footer class="site-footer">
+    <footer class="site-footer">
     <div class="container">
       <div class="footer-grid footer-grid-4">
         <div>
@@ -220,28 +241,25 @@
           <p>Заказная разработка программного обеспечения для бизнеса. Москва, проекты по всей России.</p>
         </div>
         <div>
-          <h3>Разделы</h3>
+          <h3>Направления</h3>
           <ul>
-            <li><a href="/uslugi">Услуги</a></li>
-            <li><a href="/kak-rabotaem">Как работаем</a></li>
-            <li><a href="/preimushchestva">Преимущества</a></li>
-            <li><a href="/voprosy">Вопросы</a></li>
-            <li><a href="/blog/">Блог</a></li>
-            <li><a href="/kontakty">Оставить заявку</a></li>
+            <li><a href="/avtomatizaciya-sklada/">Автоматизация склада</a></li>
+            <li><a href="/crm-na-zakaz/">CRM на заказ</a></li>
+            <li><a href="/vnedrenie-1s/">Внедрение и настройка 1С</a></li>
+            <li><a href="/integraciya-crm-1s/">Интеграция CRM и 1С</a></li>
+            <li><a href="/dokumentooborot/">Документооборот для бизнеса</a></li>
+            <li><a href="/mobilnye-prilozheniya/">Мобильные приложения</a></li>
           </ul>
         </div>
         <div>
-          <h3>Решения</h3>
+          <h3>Отраслевые страницы</h3>
           <ul>
             <li><a href="/crm-dlya-avtoservisa/">CRM для автосервиса</a></li>
             <li><a href="/crm-dlya-kliniki/">CRM для клиники</a></li>
             <li><a href="/crm-dlya-proizvodstva/">CRM для производства</a></li>
-            <li><a href="/dokumentooborot/">Документооборот для бизнеса</a></li>
-            <li><a href="/vnedrenie-1s/">Внедрение и настройка 1С</a></li>
-            <li><a href="/crm-na-zakaz/">CRM на заказ</a></li>
-            <li><a href="/integraciya-crm-1s/">Интеграция CRM и 1С</a></li>
             <li><a href="/programma-dlya-stomatologii/">Программа для стоматологии</a></li>
-            <li><a href="/avtomatizaciya-sklada/">Автоматизация склада</a></li>
+            <li><a href="/blog/">Блог</a></li>
+            <li><a href="/kak-rabotaem">Как работаем</a></li>
           </ul>
         </div>
         <div>
