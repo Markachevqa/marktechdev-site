@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>CRM для клиники и медицинского центра — запись и меньше неявок | МаркДев</title>
-  <meta name="description" content="CRM для клиники и медицинского центра: онлайн-запись, напоминания с подтверждением визита, расписание врачей, возврат пациентов и отчёт владельцу. Работает рядом с МИС, данные в РФ. Для стоматологий — отдельная страница.">
+  <title>CRM и программа для клиники — запись, расписание и меньше неявок | МаркДев</title>
+  <meta name="description" content="Программа для клиники и CRM для медицинского центра: онлайн-запись, напоминания с подтверждением визита, расписание врачей, возврат пациентов. Рядом с МИС, данные в РФ. Стоимость — после бесплатной консультации.">
   <meta name="robots" content="index, follow">
   <meta name="author" content="МаркДев">
   <link rel="canonical" href="https://marktechdev.ru/crm-dlya-kliniki/">
@@ -17,13 +17,13 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ru_RU">
   <meta property="og:site_name" content="МаркДев">
-  <meta property="og:title" content="CRM для клиники и медицинского центра: меньше неявок, больше повторных визитов">
-  <meta property="og:description" content="CRM для клиники и медцентра: онлайн-запись, напоминания, расписание врачей и кабинетов, возврат пациентов. Работает рядом с вашей МИС.">
+  <meta property="og:title" content="CRM и программа для клиники: меньше неявок, больше повторных визитов">
+  <meta property="og:description" content="Программа для клиники и CRM для медцентра: онлайн-запись, напоминания, расписание врачей, возврат пациентов. Работает рядом с МИС. Оценка — после бесплатной консультации.">
   <meta property="og:url" content="https://marktechdev.ru/crm-dlya-kliniki/">
   <meta property="og:image" content="https://marktechdev.ru/assets/og-image.png">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="CRM для клиники и медицинского центра: меньше неявок, больше повторных визитов">
-  <meta name="twitter:description" content="CRM для клиники и медцентра: онлайн-запись, напоминания, расписание врачей и кабинетов, возврат пациентов. Работает рядом с вашей МИС.">
+  <meta name="twitter:title" content="CRM и программа для клиники: меньше неявок, больше повторных визитов">
+  <meta name="twitter:description" content="Программа для клиники и CRM для медцентра: онлайн-запись, напоминания, расписание врачей, возврат пациентов. Работает рядом с МИС. Оценка — после бесплатной консультации.">
   <meta name="twitter:image" content="https://marktechdev.ru/assets/og-image.png">
 
   <link rel="preload" href="/assets/fonts/inter-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
@@ -34,8 +34,8 @@
 {
   "@context": "https://schema.org",
   "@type": "Service",
-  "name": "Внедрение CRM для клиники и медицинского центра",
-  "serviceType": "CRM-система для клиники и медицинского центра",
+  "name": "Программа и CRM для клиники и медицинского центра",
+  "serviceType": "Программа для клиники, CRM для медицинского центра",
   "description": "Онлайн-запись, напоминания с подтверждением визита, расписание врачей и кабинетов, возврат пациентов на повторный приём и вечерний отчёт владельцу в Telegram. Работает рядом с вашей МИС и 1С, данные — на серверах в России.",
   "url": "https://marktechdev.ru/crm-dlya-kliniki/",
   "provider": {
@@ -165,6 +165,14 @@
         "@type": "Answer",
         "text": "Ваши данные остаются вашими: выгрузку всех данных в Excel/CSV делаем в любой момент. В пакете «Под ключ» возможна передача исходного кода по договору. Условия работы обсуждаем индивидуально."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Чем программа для клиники отличается от МИС?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "МИС ведёт медицинскую часть и отчётность перед государством, включая сведения в ЕГИСЗ. Программа для клиники в нашем случае — CRM: запись, расписание, напоминания, возврат пациентов, операционный учёт и отчёт руководителю. Мы не заменяем МИС и не передаём данные в ЕГИСЗ."
+      }
     }
   ]
 }
@@ -177,14 +185,24 @@
     {
       "@type": "ListItem",
       "position": 1,
-      "name": "МаркДев",
-      "item": "https://marktechdev.ru/"
+      "name": "Главная",
+      "item": {
+        "@type": "WebPage",
+        "@id": "https://marktechdev.ru/",
+        "name": "Главная",
+        "url": "https://marktechdev.ru/"
+      }
     },
     {
       "@type": "ListItem",
       "position": 2,
       "name": "CRM для клиники",
-      "item": "https://marktechdev.ru/crm-dlya-kliniki/"
+      "item": {
+        "@type": "WebPage",
+        "@id": "https://marktechdev.ru/crm-dlya-kliniki/",
+        "name": "CRM для клиники",
+        "url": "https://marktechdev.ru/crm-dlya-kliniki/"
+      }
     }
   ]
 }
@@ -245,9 +263,9 @@
             <a href="/mobilnye-prilozheniya/">Мобильные приложения <small>iOS и Android, связка с вашей системой</small></a>
           </div>
         </details>
-        <a href="/kak-rabotaem">Как работаем</a>
+        <a href="/#process">Как работаем</a>
         <a href="/blog/">Блог</a>
-        <a href="/kontakty">Контакты</a>
+        <a href="/#contact">Контакты</a>
       </nav>
       <div class="header-cta">
         <a class="header-phone" href="tel:+79853318605">+7&nbsp;985&nbsp;331&#8209;86&#8209;05</a>
@@ -264,8 +282,8 @@
       <div class="container hero-grid">
         <div>
           <nav class="breadcrumbs" aria-label="Хлебные крошки"><a href="/">Главная</a><span aria-hidden="true">/</span><span>CRM для клиники</span></nav>
-          <h1>CRM для клиники и медицинского центра: меньше неявок, больше повторных визитов</h1>
-          <p class="lead">CRM для клиники и медицинского центра: онлайн-запись 24/7, напоминания с подтверждением визита, расписание врачей и кабинетов, возврат пациентов на повторный приём и вечерний отчёт владельцу в Telegram. Работает рядом с вашей МИС и 1С, данные — на серверах в России. Если нужна программа именно для стоматологии — у нас есть отдельная страница.</p>
+          <h1>Программа и CRM для клиники: меньше неявок, больше повторных визитов</h1>
+          <p class="lead">Программа для клиники от МаркДев — это CRM рядом с вашей МИС: онлайн-запись 24/7, напоминания с подтверждением визита, расписание врачей и кабинетов, возврат пациентов на повторный приём и вечерний отчёт владельцу в Telegram. Данные — на серверах в России. Если нужна программа именно для стоматологии — у нас есть <a href="/programma-dlya-stomatologii/">отдельная страница</a>.</p>
           <div class="hero-actions">
             <a class="btn btn-primary btn-lg" href="#zayavka" data-goal="Бесплатная консультация по процессам (30 минут)">
               Бесплатная консультация за 30 минут
@@ -485,6 +503,31 @@
         </aside>
       </div>
     </section>
+    <section class="section section-muted" id="programma">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker">Программа для клиники</span>
+          <h2>Какая программа для клиники нужна, если МИС уже есть</h2>
+          <p>Программа для клиники в нашем случае — это CRM рядом с медицинской информационной системой, а не её замена. Она закрывает запись, расписание, напоминания и возврат пациентов — то, с чем типовая МИС часто неудобна в ежедневной работе администраторов и руководителя.</p>
+        </div>
+        <div class="cards cards-3">
+          <article class="card">
+            <h3>Запись и расписание</h3>
+            <p>Онлайн-запись 24/7, расписание врачей и кабинетов, лист ожидания. Пациент записывается сам, администратор видит свободные слоты без переписки в мессенджерах.</p>
+          </article>
+          <article class="card">
+            <h3>Напоминания и повторные визиты</h3>
+            <p>Напоминания с подтверждением визита снижают неявки. Программа для клиники подсказывает, кого пора пригласить на контроль или повторный приём, а не держит это только в памяти регистратуры.</p>
+          </article>
+          <article class="card">
+            <h3>Рядом с МИС и 1С</h3>
+            <p>Медкарты и ЕГИСЗ остаются в вашей МИС. Мы интегрируемся по API, если МИС его даёт, и не дублируем медицинский контур. Бухгалтерия может по-прежнему работать в 1С — при необходимости настраиваем <a href="/integraciya-crm-1s/">обмен CRM с 1С</a>.</p>
+          </article>
+        </div>
+        <p>Если нужна программа именно для стоматологии — расписание кресел, планы лечения и контрольные осмотры, — смотрите <a href="/programma-dlya-stomatologii/">отдельную страницу</a>. Состав работ и стоимость CRM для клиники называем после бесплатной консультации, без прайса на сайте.</p>
+      </div>
+    </section>
+
     <section class="section" id="pakety">
       <div class="container">
         <div class="section-head">
@@ -667,6 +710,10 @@
             <summary>Можно уйти и забрать свои данные?</summary>
             <div class="faq-body"><p>Ваши данные остаются вашими: выгрузку всех данных в Excel/CSV делаем в любой момент. В пакете «Под ключ» возможна передача исходного кода по договору. Условия работы обсуждаем индивидуально.</p></div>
           </details>
+          <details class="faq-item">
+            <summary>Чем программа для клиники отличается от МИС?</summary>
+            <div class="faq-body"><p>МИС ведёт медицинскую часть и отчётность перед государством, включая сведения в ЕГИСЗ. Программа для клиники в нашем случае — CRM: запись, расписание, напоминания, возврат пациентов, операционный учёт и отчёт руководителю. Мы не заменяем МИС и не передаём данные в ЕГИСЗ.</p></div>
+          </details>
         </div>
       </div>
     </section>
@@ -697,7 +744,7 @@
           </div>
           <div class="other-niches">
             <h3>Другие отраслевые решения</h3>
-            <ul><li><a href="/crm-dlya-avtoservisa/">CRM для автосервиса</a></li><li><a href="/crm-dlya-proizvodstva/">CRM для производства</a></li><li><a href="/dokumentooborot/">Документооборот для бизнеса</a></li><li><a href="/vnedrenie-1s/">Внедрение и настройка 1С</a></li><li><a href="/crm-na-zakaz/">CRM на заказ</a></li><li><a href="/integraciya-crm-1s/">Интеграция CRM и 1С</a></li><li><a href="/programma-dlya-stomatologii/">Программа для стоматологии</a></li><li><a href="/avtomatizaciya-sklada/">Автоматизация склада</a></li><li><a href="/uslugi">Заказная разработка под любую задачу</a></li></ul>
+            <ul><li><a href="/crm-dlya-avtoservisa/">CRM для автосервиса</a></li><li><a href="/crm-dlya-proizvodstva/">CRM для производства</a></li><li><a href="/dokumentooborot/">Документооборот для бизнеса</a></li><li><a href="/vnedrenie-1s/">Внедрение и настройка 1С</a></li><li><a href="/crm-na-zakaz/">CRM на заказ</a></li><li><a href="/integraciya-crm-1s/">Интеграция CRM и 1С</a></li><li><a href="/programma-dlya-stomatologii/">Программа для стоматологии</a></li><li><a href="/avtomatizaciya-sklada/">Автоматизация склада</a></li><li><a href="/#services">Заказная разработка под любую задачу</a></li></ul>
           </div>
         </div>
 
@@ -778,7 +825,7 @@
             <li><a href="/crm-dlya-proizvodstva/">CRM для производства</a></li>
             <li><a href="/programma-dlya-stomatologii/">Программа для стоматологии</a></li>
             <li><a href="/blog/">Блог</a></li>
-            <li><a href="/kak-rabotaem">Как работаем</a></li>
+            <li><a href="/#process">Как работаем</a></li>
           </ul>
         </div>
         <div>
