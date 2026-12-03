@@ -78,40 +78,49 @@
   });
 })();
 
-// Короткие адреса разделов: /uslugi, /kontakty и т.д.
+// Якоря разделов главной: /#services, /#process и т.д.
+// Старые короткие адреса (/uslugi, /kontakty, /tehnologii…) распознаём,
+// но в адресную строку больше не записываем — это были полные дубли главной.
 (function () {
   var map = {"services": "uslugi", "process": "kak-rabotaem", "advantages": "preimushchestva", "stack": "tehnologii", "faq": "voprosy", "contact": "kontakty"};
   var rev = {}; Object.keys(map).forEach(function (k) { rev[map[k]] = k; });
   function slug(p) { return p.replace(/^\/|\/$/g, '').replace(/index\.html$/, ''); }
   function go(id, smooth) {
     var el = document.getElementById(id);
-    if (el) el.scrollIntoView({ behavior: smooth ? 'smooth' : 'auto' });
+    if (el) el.scrollIntoView({ behavior: smooth ? "smooth" : "auto" });
   }
-  document.addEventListener('click', function (e) {
-    var a = e.target.closest && e.target.closest('a[href]');
+  function urlFor(id) {
+    if (!id || id === "top") return "/";
+    return "/#" + id;
+  }
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest("a[href]");
     if (!a) return;
-    var url = new URL(a.getAttribute('href'), location.href);
+    var url = new URL(a.getAttribute("href"), location.href);
     if (url.origin !== location.origin) return;
     var s = slug(url.pathname);
-    var onMain = !!document.getElementById('services');
+    var onMain = !!document.getElementById("services");
     if (!onMain) return;
-    var id = rev[s] || (url.hash && url.hash.slice(1)) || (s === '' ? 'top' : null);
+    var id = rev[s] || (url.hash && url.hash.slice(1)) || null;
     if (!id || !document.getElementById(id)) return;
     e.preventDefault();
     go(id, true);
-    history.pushState({ id: id }, '', s ? '/' + s : '/');
+    history.pushState({ id: id }, "", urlFor(id));
   });
-  window.addEventListener('popstate', function () {
-    if (!document.getElementById('services')) return;
-    var s = slug(location.pathname); go(rev[s] || 'top', true);
+  window.addEventListener("popstate", function () {
+    if (!document.getElementById("services")) return;
+    var s = slug(location.pathname);
+    var id = rev[s] || (location.hash && location.hash.slice(1)) || "top";
+    go(id, true);
   });
-  window.addEventListener('load', function () {
+  window.addEventListener("load", function () {
     var s = slug(location.pathname);
     var id = rev[s] || (location.hash && location.hash.slice(1));
-    if (location.hash && map[location.hash.slice(1)] && document.getElementById('services')) {
-      history.replaceState(null, '', '/' + map[location.hash.slice(1)]);
+    if (rev[s] && document.getElementById("services")) {
+      history.replaceState(null, "", urlFor(rev[s]));
+      id = rev[s];
     } else if (/index\.html$/.test(location.pathname)) {
-      history.replaceState(null, '', location.pathname.replace(/index\.html$/, '') + location.hash);
+      history.replaceState(null, "", location.pathname.replace(/index\.html$/, "") + location.hash);
     }
     if (id) go(id, false);
   });
