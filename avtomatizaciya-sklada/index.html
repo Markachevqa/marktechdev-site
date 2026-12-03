@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>МаркСклад — автоматизация склада и WMS для малого склада на заказ | МаркДев</title>
-  <meta name="description" content="Автоматизация склада под ваши процессы: лёгкая WMS и складской учёт на заказ, приложение для ТСД, адресное хранение, интеграции с 1С, Ozon, Wildberries и «Честным знаком». Калькулятор потерь и бесплатная консультация по складу.">
+  <title>МаркСклад — система автоматизации склада и WMS на заказ | МаркДев</title>
+  <meta name="description" content="Система автоматизации склада МаркСклад: адресное хранение, приёмка и отгрузка по штрихкоду, приложение для ТСД, интеграции с 1С, Ozon, Wildberries и «Честным знаком». Стоимость автоматизации склада — после бесплатной консультации.">
   <meta name="keywords" content="автоматизация склада, WMS для малого склада, складской учёт на заказ, программа для склада, автоматизация складского учёта, ответственное хранение программа, ТСД кладовщик">
   <meta name="robots" content="index, follow">
   <meta name="author" content="МаркДев">
@@ -18,13 +18,13 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ru_RU">
   <meta property="og:site_name" content="МаркДев">
-  <meta property="og:title" content="МаркСклад — автоматизация склада и WMS для малого склада на заказ">
-  <meta property="og:description" content="Лёгкая WMS, приложение кладовщика для ТСД и смартфона, интеграции с 1С и маркетплейсами, биллинг ответственного хранения. Посчитайте, сколько теряет ваш склад.">
+  <meta property="og:title" content="МаркСклад — система автоматизации склада и WMS на заказ">
+  <meta property="og:description" content="Система автоматизации склада: лёгкая WMS, приложение кладовщика, интеграции с 1С и маркетплейсами. Стоимость автоматизации склада считаем после бесплатной консультации.">
   <meta property="og:url" content="https://marktechdev.ru/avtomatizaciya-sklada/">
   <meta property="og:image" content="https://marktechdev.ru/assets/og-image.png">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="МаркСклад — автоматизация склада и WMS для малого склада на заказ">
-  <meta name="twitter:description" content="Лёгкая WMS, приложение кладовщика для ТСД и смартфона, интеграции с 1С и маркетплейсами, биллинг ответственного хранения. Посчитайте, сколько теряет ваш склад.">
+  <meta name="twitter:title" content="МаркСклад — система автоматизации склада и WMS на заказ">
+  <meta name="twitter:description" content="Система автоматизации склада: лёгкая WMS, приложение кладовщика, интеграции с 1С и маркетплейсами. Стоимость автоматизации склада считаем после бесплатной консультации.">
   <meta name="twitter:image" content="https://marktechdev.ru/assets/og-image.png">
 
   <link rel="preload" href="/assets/fonts/inter-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
@@ -66,7 +66,7 @@
 {
   "@context": "https://schema.org",
   "@type": "Service",
-  "name": "Автоматизация склада и разработка WMS на заказ",
+  "name": "Система автоматизации склада и разработка WMS на заказ",
   "serviceType": "Автоматизация складского учёта, WMS для малого склада",
   "description": "Лёгкая WMS под процессы склада: приёмка по штрихкоду, адресное хранение, подбор и отгрузка, приложение кладовщика для ТСД и смартфона, интеграции с 1С, Ozon, Wildberries, ЭДО и «Честным знаком», биллинг ответственного хранения, дашборд руководителя, электронная очередь машин и сдельная оплата.",
   "url": "https://marktechdev.ru/avtomatizaciya-sklada/",
@@ -176,6 +176,14 @@
         "@type": "Answer",
         "text": "Как удобнее вам. Консультацию можно провести удалённо — по видеосвязи, фото и выгрузкам, — а при необходимости выезжаем на склад, чтобы посмотреть процессы вживую."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Что входит в систему автоматизации склада МаркСклад?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "То, что нужно вашим процессам: обычно приёмка и отгрузка по штрихкоду, адресное хранение, приложение кладовщика для ТСД или смартфона, при необходимости — интеграции с 1С, маркетплейсами, ЭДО и «Честным знаком», биллинг ответственного хранения и дашборд руководителя. Состав собираем под ваш склад, а не «все модули сразу»."
+      }
     }
   ]
 }
@@ -188,14 +196,24 @@
     {
       "@type": "ListItem",
       "position": 1,
-      "name": "МаркДев",
-      "item": "https://marktechdev.ru/"
+      "name": "Главная",
+      "item": {
+        "@type": "WebPage",
+        "@id": "https://marktechdev.ru/",
+        "name": "Главная",
+        "url": "https://marktechdev.ru/"
+      }
     },
     {
       "@type": "ListItem",
       "position": 2,
       "name": "Автоматизация склада",
-      "item": "https://marktechdev.ru/avtomatizaciya-sklada/"
+      "item": {
+        "@type": "WebPage",
+        "@id": "https://marktechdev.ru/avtomatizaciya-sklada/",
+        "name": "Автоматизация склада",
+        "url": "https://marktechdev.ru/avtomatizaciya-sklada/"
+      }
     }
   ]
 }
@@ -256,9 +274,9 @@
             <a href="/mobilnye-prilozheniya/">Мобильные приложения <small>iOS и Android, связка с вашей системой</small></a>
           </div>
         </details>
-        <a href="/kak-rabotaem">Как работаем</a>
+        <a href="/#process">Как работаем</a>
         <a href="/blog/">Блог</a>
-        <a href="/kontakty">Контакты</a>
+        <a href="/#contact">Контакты</a>
       </nav>
       <div class="header-cta">
         <a class="header-phone" href="tel:+79853318605">+7&nbsp;985&nbsp;331&#8209;86&#8209;05</a>
@@ -276,8 +294,8 @@
         <div>
           <div class="badge"><span class="badge-dot" aria-hidden="true"></span> МаркСклад</div>
           <nav class="breadcrumbs" aria-label="Хлебные крошки"><a href="/">Главная</a><span aria-hidden="true">/</span><span>Автоматизация склада</span></nav>
-          <h1>Автоматизация склада под ваши процессы: без пересорта, поиска «по памяти» и ручных ТТН</h1>
-          <p class="lead">МаркСклад — лёгкая WMS и складской учёт на заказ для небольших складов, фулфилмента и операторов ответственного хранения: приёмка и отгрузка по штрихкоду с ТСД или смартфона, адресное хранение, интеграции с 1С, маркетплейсами и «Честным знаком». Начинаем с одной самой дорогой боли и растём по шагам.</p>
+          <h1>Система автоматизации склада под ваши процессы: без пересорта, поиска «по памяти» и ручных ТТН</h1>
+          <p class="lead">МаркСклад — система автоматизации склада и лёгкая WMS на заказ для небольших складов, фулфилмента и операторов ответственного хранения: приёмка и отгрузка по штрихкоду с ТСД или смартфона, адресное хранение, интеграции с 1С, маркетплейсами и «Честным знаком». Начинаем с одной боли и растём по шагам. Стоимость автоматизации склада считаем индивидуально после бесплатной консультации.</p>
           <div class="hero-actions">
             <a class="btn btn-primary btn-lg" href="#zayavka" data-goal="Бесплатная консультация по складу">
               Бесплатная консультация по складу
@@ -779,6 +797,39 @@
       </div>
     </section>
 
+    <section class="section" id="stoimost">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker">Стоимость</span>
+          <h2>От чего зависит стоимость автоматизации склада</h2>
+          <p>На сайте нет прайса. Стоимость автоматизации склада зависит от ваших процессов, интеграций и того, с какого участка начинаем. Точную оценку даём после бесплатной консультации — когда видно, что действительно нужно вашей системе автоматизации склада, а что можно отложить.</p>
+        </div>
+        <div class="cards cards-4">
+          <article class="card">
+            <div class="icon-box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg></div>
+            <h3>Процессы и исключения</h3>
+            <p>Приёмка, адресное хранение, подбор, отгрузка, возвраты, ответственное хранение. Чем больше нестандартных сценариев, тем больше нужно спроектировать и проверить.</p>
+          </article>
+          <article class="card">
+            <div class="icon-box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7h8M8 12h8M8 17h5"/><rect x="3" y="3" width="18" height="18" rx="2"/></svg></div>
+            <h3>Интеграции</h3>
+            <p>1С, маркетплейсы, ЭДО, «Честный знак», транспортные компании: каждая связка — отдельный объём работ. Какие нужны первыми, определяем на консультации. Если учёт уже ведётся в 1С, смотрите также страницу <a href="/vnedrenie-1s/">внедрения и настройки 1С</a>.</p>
+          </article>
+          <article class="card">
+            <div class="icon-box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V5h6l2 3h8v11z"/></svg></div>
+            <h3>С какого участка начинаем</h3>
+            <p>Систему автоматизации склада можно запустить с одного участка — например, с приёмки и отгрузки по штрихкоду — и наращивать по этапам. Так первый шаг остаётся обозримым, а склад не останавливается.</p>
+          </article>
+          <article class="card">
+            <div class="icon-box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M10 6h4M9 18h6"/></svg></div>
+            <h3>Рабочие места и оборудование</h3>
+            <p>Приложение кладовщика может работать на уже имеющемся ТСД или на смартфоне со сканером. Состав мест и то, нужно ли новое оборудование, выясняем на консультации. О мобильных приложениях для сотрудников — на <a href="/mobilnye-prilozheniya/">отдельной странице</a>.</p>
+          </article>
+        </div>
+        <p><a class="btn btn-primary" href="#zayavka" data-goal="Бесплатная консультация по складу">Получить оценку после бесплатной консультации</a></p>
+      </div>
+    </section>
+
     <section class="section" id="etapy">
       <div class="container process">
         <div class="process-intro">
@@ -873,6 +924,10 @@
             <summary>Как проходит консультация: приезжаете или удалённо?</summary>
             <div class="faq-body"><p>Как удобнее вам. Консультацию можно провести удалённо — по видеосвязи, фото и выгрузкам, — а при необходимости выезжаем на склад, чтобы посмотреть процессы вживую.</p></div>
           </details>
+          <details class="faq-item">
+            <summary>Что входит в систему автоматизации склада МаркСклад?</summary>
+            <div class="faq-body"><p>То, что нужно вашим процессам: обычно приёмка и отгрузка по штрихкоду, адресное хранение, приложение кладовщика для ТСД или смартфона, при необходимости — интеграции с 1С, маркетплейсами, ЭДО и «Честным знаком», биллинг ответственного хранения и дашборд руководителя. Состав собираем под ваш склад, а не «все модули сразу».</p></div>
+          </details>
         </div>
       </div>
     </section>
@@ -899,7 +954,7 @@
           </div>
           <div class="other-niches">
             <h3>Другие решения</h3>
-            <ul><li><a href="/crm-dlya-proizvodstva/">CRM для производства</a></li><li><a href="/integraciya-crm-1s/">Интеграция CRM и 1С</a></li><li><a href="/vnedrenie-1s/">Внедрение и настройка 1С</a></li><li><a href="/dokumentooborot/">Документооборот для бизнеса</a></li><li><a href="/crm-na-zakaz/">CRM на заказ</a></li><li><a href="/crm-dlya-avtoservisa/">CRM для автосервиса</a></li><li><a href="/crm-dlya-kliniki/">CRM для клиники</a></li><li><a href="/programma-dlya-stomatologii/">Программа для стоматологии</a></li><li><a href="/uslugi">Заказная разработка под любую задачу</a></li></ul>
+            <ul><li><a href="/crm-dlya-proizvodstva/">CRM для производства</a></li><li><a href="/integraciya-crm-1s/">Интеграция CRM и 1С</a></li><li><a href="/vnedrenie-1s/">Внедрение и настройка 1С</a></li><li><a href="/dokumentooborot/">Документооборот для бизнеса</a></li><li><a href="/crm-na-zakaz/">CRM на заказ</a></li><li><a href="/crm-dlya-avtoservisa/">CRM для автосервиса</a></li><li><a href="/crm-dlya-kliniki/">CRM для клиники</a></li><li><a href="/programma-dlya-stomatologii/">Программа для стоматологии</a></li><li><a href="/#services">Заказная разработка под любую задачу</a></li></ul>
           </div>
         </div>
 
@@ -974,7 +1029,7 @@
             <li><a href="/crm-dlya-proizvodstva/">CRM для производства</a></li>
             <li><a href="/programma-dlya-stomatologii/">Программа для стоматологии</a></li>
             <li><a href="/blog/">Блог</a></li>
-            <li><a href="/kak-rabotaem">Как работаем</a></li>
+            <li><a href="/#process">Как работаем</a></li>
           </ul>
         </div>
         <div>
