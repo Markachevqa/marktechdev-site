@@ -266,3 +266,56 @@
     }, { threshold: 0.15 }).observe(target);
   }
 })();
+
+// Заявка на просмотр демо (МаркСклад и приложение). Отправляется в сервис доступа к демо.
+(function () {
+  var form = document.getElementById("demo-form");
+  if (!form) return;
+  var status = document.getElementById("demo-form-status");
+  function showStatus(ok, text) {
+    if (!status) return;
+    status.textContent = text;
+    status.classList.add("is-visible");
+    status.classList.toggle("is-ok", ok);
+    status.classList.toggle("is-err", !ok);
+  }
+  var fieldNames = { name: "имя", contact: "телефон или эл. почту", demo: "демо", consent: "согласие на обработку данных", company: "компанию", comment: "комментарий" };
+  form.addEventListener("submit", function (event) {
+    event.preventDefault();
+    if (!form.checkValidity()) {
+      form.reportValidity();
+      return;
+    }
+    var btn = form.querySelector('button[type="submit"]');
+    if (btn) { btn.disabled = true; }
+    showStatus(true, "Отправляем заявку…");
+    var data = new FormData(form);
+    var payload = {
+      name: String(data.get("name") || ""),
+      company: String(data.get("company") || ""),
+      contact: String(data.get("contact") || ""),
+      demo: String(data.get("demo") || ""),
+      comment: String(data.get("comment") || ""),
+      consent: data.get("consent") ? true : false,
+      website: String(data.get("website") || "")
+    };
+    var fallback = "Не удалось отправить заявку. Напишите нам на info@marktechdev.ru или позвоните — передадим доступ к демо.";
+    fetch(form.action, { method: "POST", mode: "cors", credentials: "omit", headers: { "Content-Type": "application/json", "Accept": "application/json" }, body: JSON.stringify(payload) })
+      .then(function (r) {
+        return r.json().catch(function () { return {}; }).then(function (j) { return { ok: r.ok && j.ok === true, j: j }; });
+      })
+      .then(function (res) {
+        if (res.ok) {
+          form.reset();
+          showStatus(true, "Спасибо! Заявка на демо отправлена. Мы рассмотрим её и свяжемся с вами, чтобы передать доступ.");
+          if (typeof window.ym === "function") { try { window.ym(114680251, "reachGoal", "demo_request"); } catch (e) {} }
+        } else if (res.j && res.j.error === "validation" && res.j.fields) {
+          showStatus(false, "Проверьте поля: " + res.j.fields.map(function (f) { return fieldNames[f] || f; }).join(", ") + ".");
+        } else {
+          showStatus(false, (res.j && res.j.message) ? res.j.message : fallback);
+        }
+      })
+      .catch(function () { showStatus(false, fallback); })
+      .then(function () { if (btn) { btn.disabled = false; } });
+  });
+})();

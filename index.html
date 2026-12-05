@@ -112,6 +112,7 @@
           </div>
         </details>
         <a href="/#process">Как работаем</a>
+        <a href="/#demo">Демо</a>
         <a href="/blog/">Блог</a>
         <a href="/#contact">Контакты</a>
       </nav>
@@ -234,6 +235,88 @@
           </ol>
           <a class="btn btn-primary" href="/avtomatizaciya-sklada/">Подробнее о решении</a>
         </aside>
+      </div>
+    </section>
+
+    <section class="section section-demo" id="demo">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker">Демо</span>
+          <h2>Посмотрите наши продукты в работе</h2>
+          <p>У нас есть два демо-стенда на тестовых данных: складская система МаркСклад и мобильное приложение для приёма заказов. Оставьте заявку — мы рассмотрим её и передадим вам логин и пароль для входа.</p>
+        </div>
+        <div class="demo-grid">
+          <div class="demo-products">
+            <article class="product-card demo-card">
+              <div class="badge"><span class="badge-dot" aria-hidden="true"></span> МаркСклад</div>
+              <h3>Складская система</h3>
+              <p>Полный складской цикл глазами сотрудника и руководителя: от заказа до отгрузки.</p>
+              <ul class="demo-list">
+                <li>Задания на ТСД или смартфоне и маршрут к ячейке</li>
+                <li>Сканирование и проверка товара при отборе</li>
+                <li>Отгрузка у ворот и обновление учёта</li>
+                <li>Карта склада и статусы заказов для руководителя</li>
+              </ul>
+            </article>
+            <article class="product-card demo-card">
+              <div class="badge"><span class="badge-dot" aria-hidden="true"></span> Приложение</div>
+              <h3>Мобильное приложение для приёма заказов</h3>
+              <p>Универсальный прототип для малого бизнеса: нишу выбираем в настройках, например автозапчасти, цветы или копицентр.</p>
+              <ul class="demo-list">
+                <li>Заказы из Telegram, MAX, почты и с сайта в одной ленте</li>
+                <li>Сотрудники ведут заказ от приёма до выдачи</li>
+                <li>Руководитель видит выполнение и отчёты</li>
+                <li>Клиент выбирает категорию, смотрит цены и оформляет заказ</li>
+              </ul>
+            </article>
+            <ol class="demo-steps" aria-label="Как получить доступ">
+              <li><i>1</i><span><b>Заявка</b> Заполните форму и выберите демо.</span></li>
+              <li><i>2</i><span><b>Рассмотрение</b> Мы проверим заявку и свяжемся с вами.</span></li>
+              <li><i>3</i><span><b>Доступ</b> Передадим логин и пароль. Доступ действует 7 дней.</span></li>
+            </ol>
+          </div>
+
+          <form class="form" id="demo-form" action="https://app.marktechdev.ru/api/demo-request" method="POST" novalidate>
+            <h3 class="demo-form-title">Заявка на просмотр демо</h3>
+            <div class="demo-hp" aria-hidden="true">
+              <label for="demo-website">Сайт</label>
+              <input id="demo-website" name="website" type="text" tabindex="-1" autocomplete="off">
+            </div>
+            <div class="form-row-2">
+              <div class="form-row">
+                <label for="demo-name">Имя <span class="req" aria-hidden="true">*</span></label>
+                <input class="ym-disable-keys" id="demo-name" name="name" type="text" autocomplete="name" required maxlength="100" placeholder="Как к вам обращаться">
+              </div>
+              <div class="form-row">
+                <label for="demo-company">Компания</label>
+                <input class="ym-disable-keys" id="demo-company" name="company" type="text" autocomplete="organization" maxlength="150" placeholder="Название компании">
+              </div>
+            </div>
+            <div class="form-row">
+              <label for="demo-contact">Телефон или эл. почта <span class="req" aria-hidden="true">*</span></label>
+              <input class="ym-disable-keys" id="demo-contact" name="contact" type="text" autocomplete="tel" required maxlength="150" placeholder="Чтобы передать доступ">
+            </div>
+            <div class="form-row">
+              <label for="demo-which">Какое демо посмотреть <span class="req" aria-hidden="true">*</span></label>
+              <select id="demo-which" name="demo" required>
+                <option value="both">Оба: склад и приложение</option>
+                <option value="wms">МаркСклад — складская система</option>
+                <option value="app">Мобильное приложение для приёма заказов</option>
+              </select>
+            </div>
+            <div class="form-row">
+              <label for="demo-comment">Комментарий</label>
+              <textarea class="ym-disable-keys" id="demo-comment" name="comment" maxlength="2000" placeholder="Например: чем занимается компания и что хотите посмотреть"></textarea>
+            </div>
+            <label class="consent">
+              <input type="checkbox" name="consent" value="1" required>
+              <span>Даю <a href="/soglasie.html" target="_blank" rel="noopener">согласие на обработку моих персональных данных</a> <span class="req" aria-hidden="true">*</span></span>
+            </label>
+            <button class="btn btn-primary btn-lg" type="submit">Запросить демо</button>
+            <p class="form-note">Порядок обработки данных описан в <a href="/privacy.html" target="_blank" rel="noopener">Политике обработки персональных данных</a>.</p>
+            <div class="form-status" id="demo-form-status" role="status" aria-live="polite"></div>
+          </form>
+        </div>
       </div>
     </section>
 

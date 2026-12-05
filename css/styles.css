@@ -1826,3 +1826,24 @@ main section[id] { scroll-margin-top: calc(var(--header-h) + 0.75rem); }
 @media (max-width: 720px) {
   .dir-item { grid-template-columns: 1fr; gap: 0.2rem; }
 }
+
+/* Демо-продукты и заявка на демо */
+.section-demo { border-top: 1px solid var(--border); }
+.demo-grid { display: grid; gap: 2rem; }
+@media (min-width: 960px) { .demo-grid { grid-template-columns: 1.1fr 0.9fr; gap: 2.5rem; align-items: start; } }
+.demo-products { display: grid; gap: 1rem; }
+@media (min-width: 640px) and (max-width: 959px) { .demo-products { grid-template-columns: 1fr 1fr; } .demo-steps { grid-column: 1 / -1; } }
+.demo-card h3 { font-size: 1.5rem; }
+.demo-card p { margin-bottom: 0.85rem; }
+.demo-list { margin: 0; padding: 0; list-style: none; display: grid; gap: 0.4rem; }
+.demo-list li { position: relative; padding-left: 1rem; font-size: 0.9rem; color: var(--fg); }
+.demo-list li::before { content: ""; position: absolute; left: 0; top: 0.6em; width: 0.38rem; height: 0.38rem; border-radius: 50%; background: var(--accent); }
+.demo-steps { display: grid; gap: 0.6rem; margin: 0.25rem 0 0; padding: 0; list-style: none; }
+@media (min-width: 640px) { .demo-steps { grid-template-columns: repeat(3, 1fr); } }
+.demo-steps li { display: grid; grid-template-columns: 1.6rem 1fr; gap: 0.6rem; align-items: start; padding: 0.8rem 0.9rem; border: 1px solid var(--border); border-radius: 0.7rem; background: var(--card); font-size: 0.88rem; color: var(--muted-fg); }
+.demo-steps b { display: block; color: var(--fg); font-weight: 600; }
+.demo-steps i { font: 600 0.75rem/1.6rem var(--font-mono); font-style: normal; text-align: center; width: 1.6rem; height: 1.6rem; border-radius: 50%; background: var(--accent); color: var(--accent-ink); }
+.demo-form-title { margin: 0 0 1.1rem; font-family: var(--font-heading); font-size: 1.6rem; font-weight: 600; line-height: 1.15; }
+.demo-hp { position: absolute !important; left: -9999px !important; width: 1px; height: 1px; overflow: hidden; }
+#demo-form { position: relative; }
+@media (min-width: 960px) { #demo-form { position: sticky; top: calc(var(--header-h) + 1.5rem); } }
