@@ -30,7 +30,7 @@
 
   <link rel="preload" href="/assets/fonts/inter-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/fonts.css">
-  <link rel="stylesheet" href="/css/styles.css">
+  <link rel="stylesheet" href="/css/styles.css?v=20261205b">
 
   <script type="application/ld+json">
   {
@@ -270,15 +270,15 @@
               </ul>
             </article>
             <ol class="demo-steps" aria-label="Как получить доступ">
-              <li><i>1</i><span><b>Заявка</b> Заполните форму и выберите демо.</span></li>
-              <li><i>2</i><span><b>Рассмотрение</b> Мы проверим заявку и свяжемся с вами.</span></li>
-              <li><i>3</i><span><b>Доступ</b> Передадим логин и пароль. Доступ действует 7 дней.</span></li>
+              <li><span><strong>Заявка.</strong> Заполните форму и выберите демо.</span></li>
+              <li><span><strong>Рассмотрение.</strong> Мы проверим заявку и свяжемся с вами.</span></li>
+              <li><span><strong>Доступ.</strong> Передадим логин и пароль. Доступ действует 7 дней.</span></li>
             </ol>
           </div>
 
           <form class="form" id="demo-form" action="https://app.marktechdev.ru/api/demo-request" method="POST" novalidate>
             <h3 class="demo-form-title">Заявка на просмотр демо</h3>
-            <div class="demo-hp" aria-hidden="true">
+            <div class="demo-hp" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden">
               <label for="demo-website">Сайт</label>
               <input id="demo-website" name="website" type="text" tabindex="-1" autocomplete="off">
             </div>
@@ -619,6 +619,6 @@
     </div>
   </footer>
 
-  <script src="/js/main.js"></script>
+  <script src="/js/main.js?v=20261205b"></script>
 </body>
 </html>

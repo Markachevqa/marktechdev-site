@@ -1838,11 +1838,12 @@ main section[id] { scroll-margin-top: calc(var(--header-h) + 0.75rem); }
 .demo-list { margin: 0; padding: 0; list-style: none; display: grid; gap: 0.4rem; }
 .demo-list li { position: relative; padding-left: 1rem; font-size: 0.9rem; color: var(--fg); }
 .demo-list li::before { content: ""; position: absolute; left: 0; top: 0.6em; width: 0.38rem; height: 0.38rem; border-radius: 50%; background: var(--accent); }
-.demo-steps { display: grid; gap: 0.6rem; margin: 0.25rem 0 0; padding: 0; list-style: none; }
+.demo-steps { display: grid; gap: 0.6rem; margin: 0.25rem 0 0; padding: 0; list-style: none; counter-reset: demo-step; }
 @media (min-width: 640px) { .demo-steps { grid-template-columns: repeat(3, 1fr); } }
-.demo-steps li { display: grid; grid-template-columns: 1.6rem 1fr; gap: 0.6rem; align-items: start; padding: 0.8rem 0.9rem; border: 1px solid var(--border); border-radius: 0.7rem; background: var(--card); font-size: 0.88rem; color: var(--muted-fg); }
-.demo-steps b { display: block; color: var(--fg); font-weight: 600; }
-.demo-steps i { font: 600 0.75rem/1.6rem var(--font-mono); font-style: normal; text-align: center; width: 1.6rem; height: 1.6rem; border-radius: 50%; background: var(--accent); color: var(--accent-ink); }
+.demo-steps li { display: grid; grid-template-columns: 1.6rem 1fr; column-gap: 0.6rem; align-items: start; padding: 0.8rem 0.9rem; border: 1px solid var(--border); border-radius: 0.7rem; background: var(--card); font-size: 0.88rem; color: var(--muted-fg); counter-increment: demo-step; }
+.demo-steps li::before { content: counter(demo-step); font: 600 0.75rem/1.6rem var(--font-mono); font-style: normal; text-align: center; width: 1.6rem; height: 1.6rem; border-radius: 50%; background: var(--accent); color: var(--accent-ink); }
+.demo-steps li > * { grid-column: 2; }
+.demo-steps strong { display: block; color: var(--fg); font-weight: 600; }
 .demo-form-title { margin: 0 0 1.1rem; font-family: var(--font-heading); font-size: 1.6rem; font-weight: 600; line-height: 1.15; }
 .demo-hp { position: absolute !important; left: -9999px !important; width: 1px; height: 1px; overflow: hidden; }
 #demo-form { position: relative; }
