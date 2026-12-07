@@ -209,6 +209,12 @@
         total = loss;
         gain = loss * r;
         last = { loss: loss, routine: routine, total: total, gain: gain, hours: hours, staff: vals.staff || 0, h: vals.h || 0, rate: vals.rate || 0, r: (vals.r || 0), mode: mode };
+      } else if (mode === "crm-count") {
+        loss = (vals.n || 0) * p;
+        routine = (vals.h || 0) * 4.33;
+        total = loss;
+        gain = loss * r;
+        last = { loss: loss, routine: routine, total: total, gain: gain, hours: routine, mode: mode };
       } else {
         loss = (vals.n || 0) * p * (vals.check || 0);
         routine = (vals.h || 0) * 4.33 * (vals.rate || 0);
@@ -223,7 +229,7 @@
       animate("calc-loss", loss);
       animate("calc-routine", routine);
       var ru = document.getElementById("calc-routine-unit");
-      if (ru) ru.textContent = (mode === "docflow" || mode === "onec" || mode === "hours") ? "ч" : "₽";
+      if (ru) ru.textContent = (mode === "docflow" || mode === "onec" || mode === "hours" || mode === "crm-count") ? "ч" : "₽";
       animate("calc-gain", gain);
       animate("calc-gain-year", gain * 12);
       var bl = document.getElementById("calc-bar-loss"), bg = document.getElementById("calc-bar-gain");
@@ -247,6 +253,12 @@
           " ч/нед на ручной ввод и сверки (на одного), ставка " + fmtN(vals.rate || 0) + " ₽/ч, доля, которую реально снять, " +
           fmtN(vals.r || 0) + "%. Оценка потерь — ~" + fmtN(last.total) + " ₽ в месяц (~" + fmtN(last.total * 12) +
           " ₽ в год), можно вернуть ~" + fmtN(last.gain) + " ₽ в месяц. Хочу обсудить, как вернуть эти деньги.";
+      } else if (last.mode === "crm-count") {
+        text = "Оценка с калькулятора на сайте: " + fmtN(vals.n || 0) + " " + unit + " в месяц, теряется " + fmtN(vals.p || 0) +
+          "%, доля, которую реально вернуть, " + fmtN(vals.r || 0) + "%, ручной учёт " + fmtN(vals.h || 0) +
+          " ч/нед. Оценка потерь — ~" + fmtN(last.total) + " " + unit + " в месяц (~" + fmtN(last.total * 12) +
+          " в год), можно вернуть ~" + fmtN(last.gain) + " " + unit + " в месяц, рутина ~" + fmtN(last.routine) +
+          " ч в месяц. Хочу обсудить расчёт на бесплатной консультации.";
       } else {
         text = "Расчёт с калькулятора на сайте: " + fmtN(vals.n || 0) + " " + unit + " в месяц, теряется " + fmtN(vals.p || 0) +
           "%, средний чек " + fmtN(vals.check || 0) + " ₽, ручной учёт " + fmtN(vals.h || 0) + " ч/нед. Оценка потерь — ~" +
