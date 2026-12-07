@@ -260,7 +260,7 @@
   }
 })();
 
-// Заявка на просмотр демо (МаркСклад и приложение). Отправляется в сервис доступа к демо.
+// Заявка на просмотр демо (МаркСклад, приложение, CRM для стоматологии). Отправляется в сервис доступа к демо.
 (function () {
   var form = document.getElementById("demo-form");
   if (!form) return;
@@ -271,6 +271,12 @@
     status.classList.add("is-visible");
     status.classList.toggle("is-ok", ok);
     status.classList.toggle("is-err", !ok);
+  }
+  // Ссылка вида /?demo=stoma#demo сразу выбирает нужное демо в форме.
+  var preset = new URLSearchParams(window.location.search).get("demo");
+  var select = form.querySelector('select[name="demo"]');
+  if (preset && select && select.querySelector('option[value="' + preset.replace(/[^a-z]/g, "") + '"]')) {
+    select.value = preset.replace(/[^a-z]/g, "");
   }
   var fieldNames = { name: "имя", contact: "телефон или эл. почту", demo: "демо", consent: "согласие на обработку данных", company: "компанию", comment: "комментарий" };
   form.addEventListener("submit", function (event) {
