@@ -667,9 +667,9 @@
         <div>
           <span class="kicker">Калькулятор потерь</span>
           <h2>Сколько времени и заказов теряет ваш склад</h2>
-          <p class="subhead">Подставьте свои цифры. Калькулятор покажет, сколько заказов с ошибками, часов на поиск товара и ручные документы, инвентаризаций и расхождений учёта набегает в месяц, и оценит, сколько можно вернуть после автоматизации.</p>
+          <p class="subhead">Подставьте свои цифры. Калькулятор покажет, сколько заказов с ошибками, часов на поиск товара и ручные документы, инвентаризаций и расхождений учёта набегает в месяц. Это самопроверка по вашим данным, а не обещание экономии.</p>
           <div class="form calc-form" id="sklad-calc" role="group" aria-label="Исходные данные для расчёта">
-            <div class="calc-mini" aria-hidden="true"><span>Уходит</span><strong>~<span id="sc-mini">0</span>&nbsp;ч/мес</strong><span class="calc-mini-gain">вернуть ~<span id="sc-mini-gain">0</span>&nbsp;ч</span></div>
+            <div class="calc-mini" aria-hidden="true"><span>Уходит</span><strong>~<span id="sc-mini">0</span>&nbsp;ч/мес</strong></div>
             <div class="range-row">
               <div class="range-head">
                 <label for="sc-staff">Сотрудников на складе: кладовщики, комплектовщики, водители</label>
@@ -732,20 +732,15 @@
           <p class="calc-big-label">Рабочего времени уходит примерно</p>
           <p class="calc-big"><span id="sc-total">0</span><span class="calc-cur">&nbsp;ч</span><span class="calc-per">в месяц</span></p>
           <p class="calc-year">≈ <strong id="sc-total-year">0</strong>&nbsp;ч в год</p>
-          <div class="calc-bar" aria-hidden="true">
-            <div class="calc-bar-track"><div class="calc-bar-loss" id="sc-bar-loss"></div><div class="calc-bar-gain" id="sc-bar-gain"></div></div>
-            <div class="calc-legend"><span><i class="lg-loss"></i>Потери</span><span><i class="lg-gain"></i>Можно вернуть с системой</span></div>
-          </div>
           <div class="calc-lines">
-            <div class="calc-line sc-line"><span>Ошибки сборки и возвраты<small>~<b id="sc-l-err">0</b>&nbsp;заказов с ошибкой в месяц · оценка снижения −50%</small></span><strong>−<span id="sc-s-err">0</span>&nbsp;зак.<small>меньше в месяц</small></strong></div>
-            <div class="calc-line sc-line"><span>Поиск товара и ручные документы<small>~<b id="sc-l-manual">0</b>&nbsp;ч/мес · оценка снижения −40%</small></span><strong>−<span id="sc-s-manual">0</span>&nbsp;ч<small>меньше в месяц</small></strong></div>
-            <div class="calc-line sc-line"><span>Инвентаризации (рабочее время на пересчёт)<small>~<b id="sc-l-inv">0</b>&nbsp;ч/мес · оценка снижения −50%</small></span><strong>−<span id="sc-s-inv">0</span>&nbsp;ч<small>меньше в месяц</small></strong></div>
-            <div class="calc-line sc-line"><span>Расхождения учёта и пересорт<small>~<b id="sc-l-short">0</b>&nbsp;поз./мес · оценка снижения −30%</small></span><strong>−<span id="sc-s-short">0</span>&nbsp;поз.<small>меньше в месяц</small></strong></div>
-            <div class="calc-line calc-line-accent"><span>Можно вернуть рабочего времени (оценка)</span><strong><span id="sc-save">0</span>&nbsp;ч<small>/мес · <span id="sc-save-year">0</span>&nbsp;ч в год</small></strong></div>
+            <div class="calc-line sc-line"><span>Ошибки сборки и возвраты</span><strong><span id="sc-l-err">0</span>&nbsp;зак.<small>в месяц</small></strong></div>
+            <div class="calc-line sc-line"><span>Поиск товара и ручные документы</span><strong><span id="sc-l-manual">0</span>&nbsp;ч<small>в месяц</small></strong></div>
+            <div class="calc-line sc-line"><span>Инвентаризации (рабочее время на пересчёт)</span><strong><span id="sc-l-inv">0</span>&nbsp;ч<small>в месяц</small></strong></div>
+            <div class="calc-line sc-line"><span>Расхождения учёта и пересорт</span><strong><span id="sc-l-short">0</span>&nbsp;поз.<small>в месяц</small></strong></div>
+            <div class="calc-line"><span>В пересчёте на рабочие смены</span><strong><span id="sc-shifts">0</span>&nbsp;смен<small>в месяц</small></strong></div>
           </div>
-          <a class="btn btn-primary btn-lg btn-block" href="#zayavka" data-goal="Разбор расчёта потерь на консультации" data-sc-cta>Получить точный расчёт на консультации <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-          <p class="calc-assume"><strong>Расчёт оценочный, точные цифры — после бесплатной консультации.</strong> Ошибки = заказы × доля ошибок. Поиск и документы = часы в день × 22 рабочих дня. Инвентаризации = число в год × дни × сотрудники × 8 ч ÷ 12. Расхождения учёта — по вашим данным за месяц. Возврат: ошибки −50%, поиск и документы −40%, инвентаризации −50%, расхождения −30%. В общий итог входит только рабочее время (поиск и документы, инвентаризации); ошибки и расхождения показаны отдельно в штуках. Коэффициенты взяты осторожно, ниже диапазонов из опубликованных результатов внедрения WMS и сканирования штрихкодов; простой склада во время инвентаризации и потерянные клиенты не учитываются.</p>
-          <p class="calc-sources">Ориентиры: снижение ошибок отгрузки на 35% и точность остатков 99,8% (<a href="https://www.pentawms.ru/resanta/" target="_blank" rel="noopener nofollow">PentaWMS, «Ресанта»</a>); инвентаризация в 2 раза быстрее, ошибки «человеческого фактора» к нулю (<a href="https://sitec-it.ru/projects/wms-logistika/vnedrili-1s-wms-na-krupneyshem-ressornom-zavode-rossii/" target="_blank" rel="noopener nofollow">СИТЕК, 1С:WMS</a>); комплектование быстрее на 40%, инвентаризация на 50% (<a href="https://infostart.ru/1c/articles/2175617/" target="_blank" rel="noopener nofollow">Инфостарт, AS WMS</a>); инвентаризация в 6 раз быстрее (<a href="https://leadwms.ru/business/news/yaroslavskij-motornyj-zavod-avtomatiziroval-sklad-lead-wms" target="_blank" rel="noopener nofollow">LEAD WMS, ЯМЗ</a>). Это результаты других компаний, а не наши кейсы.</p>
+          <a class="btn btn-primary btn-lg btn-block" href="#zayavka" data-goal="Разбор расчёта потерь на консультации" data-sc-cta>Обсудить оценку на консультации <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <p class="calc-assume"><strong>Это самопроверка, а не обещание экономии.</strong> Ошибки = заказы × доля ошибок. Поиск и документы = часы в день × 22 рабочих дня. Инвентаризации = число в год × дни × сотрудники × 8 ч ÷ 12. Расхождения учёта — по вашим данным за месяц. В общий итог входит только рабочее время (поиск и документы, инвентаризации); ошибки и расхождения показаны отдельно в штуках. Простой склада во время инвентаризации и потерянные клиенты не учитываются. Реальную картину разберём на бесплатной консультации.</p>
         </div>
       </div>
     </section>
@@ -767,18 +762,18 @@
         <div>
           <div class="table-wrap">
             <table class="compare ex">
-              <thead><tr><th scope="col">Статья</th><th scope="col">Уходит в месяц</th><th scope="col">Снижение</th><th scope="col" class="col-us">Вернуть в месяц</th></tr></thead>
+              <thead><tr><th scope="col">Статья</th><th scope="col">Уходит в месяц</th></tr></thead>
               <tbody>
-              <tr><th scope="row">Ошибки сборки и возвраты</th><td>23 зак.</td><td>−50%</td><td class="col-us">11 зак.</td></tr>
-              <tr><th scope="row">Поиск товара и ручные документы</th><td>110 ч</td><td>−40%</td><td class="col-us">44 ч</td></tr>
-              <tr><th scope="row">Инвентаризации (рабочее время на пересчёт)</th><td>21 ч</td><td>−50%</td><td class="col-us">11 ч</td></tr>
-              <tr><th scope="row">Расхождения учёта и пересорт</th><td>50 поз.</td><td>−30%</td><td class="col-us">15 поз.</td></tr>
-              <tr class="ex-total"><th scope="row">Рабочего времени в месяц</th><td>131 ч</td><td></td><td class="col-us">55 ч</td></tr>
-              <tr class="ex-total"><th scope="row">Рабочего времени в год</th><td>1&nbsp;576 ч</td><td></td><td class="col-us">656 ч</td></tr>
+              <tr><th scope="row">Ошибки сборки и возвраты</th><td>23 зак.</td></tr>
+              <tr><th scope="row">Поиск товара и ручные документы</th><td>110 ч</td></tr>
+              <tr><th scope="row">Инвентаризации (рабочее время на пересчёт)</th><td>21 ч</td></tr>
+              <tr><th scope="row">Расхождения учёта и пересорт</th><td>50 поз.</td></tr>
+              <tr class="ex-total"><th scope="row">Рабочего времени в месяц</th><td>131 ч · 16 смен</td></tr>
+              <tr class="ex-total"><th scope="row">Рабочего времени в год</th><td>1&nbsp;576 ч</td></tr>
               </tbody>
             </table>
           </div>
-          <p class="ex-note">Даже если учесть только самые очевидные статьи и взять осторожные коэффициенты, получается заметный объём потерянного времени. Где именно теряет ваш склад, покажет бесплатная консультация.</p>
+          <p class="ex-note">Цифры показывают, сколько времени и ошибок набегает уже сейчас. Где именно теряет ваш склад, покажет бесплатная консультация.</p>
         </div>
       </div>
     </section>
@@ -1035,7 +1030,7 @@
     </div>
   </footer>
 
-  <script src="/js/main.js?v=20261207b"></script>
+  <script src="/js/main.js?v=20261207c"></script>
   <!-- scene-js --><script src="/js/sklad-scene.js" defer></script>
   <script>
 // Калькулятор потерь и экономии склада (оценка). Без внешних зависимостей.
@@ -1043,7 +1038,7 @@
   "use strict";
   var root = document.getElementById("sklad-calc");
   if (!root) return;
-  var K = {"err": 0.5, "manual": 0.4, "inv": 0.5, "short": 0.3}, WD = 22, SH = 8;
+  var WD = 22, SH = 8;
   // Цели Яндекс.Метрики: срабатывают только после добавления счётчика (src/add_metrika.py задаёт window.MARKDEV_YM_ID)
   function goal(name) {
     try { if (window.MARKDEV_YM_ID && typeof window.ym === "function") window.ym(window.MARKDEV_YM_ID, "reachGoal", name); } catch (e) {}
@@ -1063,7 +1058,7 @@
     return isFinite(v) && v > 0 ? v : 0;
   }
   function compute(v) {
-    // Без денег: заказы с ошибкой, часы работы, позиции с расхождением. В общий итог идут только часы.
+    // Самопроверка: заказы с ошибкой, часы работы, позиции с расхождением. Без коэффициентов «экономии».
     var staff = v.staff;
     var hrs = Math.min(v.hours, staff * SH);
     var loss = {
@@ -1072,13 +1067,9 @@
       inv: v.inv * Math.min(v.invdays, 365) * staff * SH / 12,
       short: v.short
     };
-    var save = {}, tl = 0, ts = 0;
-    Object.keys(loss).forEach(function (k) {
-      if (!isFinite(loss[k])) loss[k] = 0;
-      save[k] = loss[k] * K[k];
-      if (k === "manual" || k === "inv") { tl += loss[k]; ts += save[k]; }
-    });
-    return { loss: loss, save: save, total: tl, saving: ts };
+    Object.keys(loss).forEach(function (k) { if (!isFinite(loss[k])) loss[k] = 0; });
+    var tl = loss.manual + loss.inv;
+    return { loss: loss, total: tl, shifts: tl / 8 };
   }
   var vals = {};
   function setFill(r) {
@@ -1118,12 +1109,8 @@
   function update() {
     var r = compute(vals); last = r;
     put("sc-total", r.total); put("sc-total-year", r.total * 12);
-    put("sc-mini", r.total); put("sc-mini-gain", r.saving);
-    put("sc-save", r.saving); put("sc-save-year", r.saving * 12);
-    Object.keys(r.loss).forEach(function (k) { put("sc-l-" + k, r.loss[k]); put("sc-s-" + k, r.save[k]); });
-    var bl = document.getElementById("sc-bar-loss"), bg = document.getElementById("sc-bar-gain");
-    if (bl) bl.style.width = r.total > 0 ? "100%" : "0%";
-    if (bg) bg.style.width = r.total > 0 ? Math.round(r.saving / r.total * 100) + "%" : "0%";
+    put("sc-mini", r.total); put("sc-shifts", r.shifts);
+    Object.keys(r.loss).forEach(function (k) { put("sc-l-" + k, r.loss[k]); });
   }
   function pl(n, a, b, c) { // 1 сотрудник, 2 сотрудника, 5 сотрудников
     n = Math.abs(Math.round(n)); var m10 = n % 10, m100 = n % 100;
@@ -1135,7 +1122,7 @@
       fmt(v.orders) + " заказов в месяц, ошибки сборки " + fmtD(v.errpct) + "%, " +
       fmtD(v.hours) + " ч в день на поиск и документы, " + fmt(v.inv) + " " + pl(v.inv, "инвентаризация", "инвентаризации", "инвентаризаций") + " в год по " + fmtD(v.invdays) + " дн., расхождений учёта " +
       fmt(v.short) + " поз. в месяц. Оценка: ~" + fmt(r.loss.err) + " заказов с ошибкой в месяц, ~" + fmt(r.total) + " ч в месяц на ручную работу и инвентаризации (~" + fmt(r.total * 12) +
-      " ч в год), можно вернуть ~" + fmt(r.saving) + " ч в месяц (~" + fmt(r.saving * 12) + " ч в год). Хочу точный расчёт на бесплатной консультации.";
+      " ч в год). Хочу обсудить расчёт на бесплатной консультации.";
   }
   update();
   var hidden = document.getElementById("sc-hidden"), msg = document.getElementById("message");

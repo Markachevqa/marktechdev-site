@@ -56,7 +56,7 @@
     }
     // Фиксируем факт и редакцию согласия, чтобы в письме-заявке было подтверждение его получения
     data.set("consent", "Согласие на обработку ПД дано (редакция от 05.12.2026, https://marktechdev.ru/soglasie.html)");
-    var fallback = "Не удалось отправить заявку. Напишите нам на info@marktechdev.ru — ответим в течение рабочего дня.";
+    var fallback = "Не удалось отправить заявку. Напишите нам на info@marktechdev.ru — свяжемся с вами.";
     fetch(form.action, { method: "POST", mode: "cors", credentials: "omit", headers: { "Accept": "application/json" }, body: data })
       .then(function (r) {
         return r.json()
@@ -66,7 +66,7 @@
       .then(function (res) {
         if (res.ok) {
           form.reset();
-          showStatus(true, "Спасибо! Заявка отправлена — мы ответим в течение рабочего дня.");
+          showStatus(true, "Спасибо! Заявка отправлена — мы свяжемся с вами.");
         } else {
           showStatus(false, (res.j && res.j.message) ? res.j.message : fallback);
         }
