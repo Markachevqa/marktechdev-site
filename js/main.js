@@ -272,7 +272,8 @@
     status.classList.toggle("is-ok", ok);
     status.classList.toggle("is-err", !ok);
   }
-  // Ссылка вида /?demo=stoma#demo сразу выбирает нужное демо в форме.
+  // Ссылка вида /?demo=wms#demo, /?demo=app#demo или /?demo=stoma#demo сразу выбирает нужное демо в форме.
+  // Без параметра (пункт «Демо») остаётся подсказка «Выберите демо». Ручная смена не блокируется.
   var preset = new URLSearchParams(window.location.search).get("demo");
   var select = form.querySelector('select[name="demo"]');
   if (preset && select && select.querySelector('option[value="' + preset.replace(/[^a-z]/g, "") + '"]')) {
