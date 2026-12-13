@@ -272,7 +272,7 @@
     status.classList.toggle("is-ok", ok);
     status.classList.toggle("is-err", !ok);
   }
-  // Ссылка вида /?demo=wms#demo, /?demo=app#demo или /?demo=stoma#demo сразу выбирает нужное демо в форме.
+  // Параметр ?demo= (wms, app, stoma) сразу выбирает пункт. Якорь (#demo-form или #demo) на выбор не влияет.
   // Без параметра (пункт «Демо») остаётся подсказка «Выберите демо». Ручная смена не блокируется.
   var preset = new URLSearchParams(window.location.search).get("demo");
   var select = form.querySelector('select[name="demo"]');

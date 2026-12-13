@@ -1846,5 +1846,5 @@ main section[id] { scroll-margin-top: calc(var(--header-h) + 0.75rem); }
 .demo-steps strong { display: block; color: var(--fg); font-weight: 600; }
 .demo-form-title { margin: 0 0 1.1rem; font-family: var(--font-heading); font-size: 1.6rem; font-weight: 600; line-height: 1.15; }
 .demo-hp { position: absolute !important; left: -9999px !important; width: 1px; height: 1px; overflow: hidden; }
-#demo-form { position: relative; }
+#demo-form { position: relative; scroll-margin-top: calc(var(--header-h) + 0.75rem); }
 @media (min-width: 960px) { #demo-form { position: sticky; top: calc(var(--header-h) + 1.5rem); } }
