@@ -1304,21 +1304,7 @@ main section[id] { scroll-margin-top: calc(var(--header-h) + 0.75rem); }
 }
 
 
-/* Company phone in header */
-.header-phone {
-  color: var(--fg);
-  font-weight: 500;
-  white-space: nowrap;
-  letter-spacing: 0.01em;
-  font-variant-numeric: tabular-nums;
-  text-decoration: none;
-}
-.header-phone:hover { color: var(--accent); }
-@media (max-width: 859px) {
-  .header-phone { font-size: 0.875rem; }
-}
 @media (min-width: 1100px) and (max-width: 1279px) {
-  .header-phone { font-size: 0.875rem; }
   .nav { gap: 0.7rem; }
   .nav a { font-size: 0.8125rem; }
   .header-inner { gap: 1rem; }
@@ -1577,8 +1563,6 @@ main section[id] { scroll-margin-top: calc(var(--header-h) + 0.75rem); }
 }
 .article-form-copy h2 { margin-bottom: 0.7rem; }
 .article-form-copy p { color: var(--muted-fg); font-size: 1.02rem; }
-.article-form-copy .header-phone,
-.article-form-copy a[href^="tel"] { color: var(--fg); font-weight: 550; }
 .article-form-section .form textarea { min-height: 6.5rem; }
 
 .related-posts { margin-top: 3rem; }
@@ -1603,9 +1587,8 @@ main section[id] { scroll-margin-top: calc(var(--header-h) + 0.75rem); }
 .nav a.nav-featured::before { content: ""; display: inline-block; width: 0.42rem; height: 0.42rem; margin-right: 0.4rem; border-radius: 50%; background: var(--accent); vertical-align: 0.1rem; }
 .nav a.nav-featured:hover { color: var(--primary-hover); }
 .nav a { white-space: nowrap; }
-@media (min-width: 1100px) and (max-width: 1279px) { .nav { gap: 0.55rem; } .header-phone { display: none; } }
+@media (min-width: 1100px) and (max-width: 1279px) { .nav { gap: 0.55rem; } }
 @media (min-width: 1280px) { .nav { gap: 1.1rem; } }
-@media (min-width: 1280px) and (max-width: 1439px) { .header-phone { display: none; } }
 @media (min-width: 1440px) { .site-header .container { width: min(100% - 2rem, 82rem); } }
 .feature-badge { display: inline-block; align-self: flex-start; margin-bottom: 0.9rem; padding: 0.2rem 0.65rem; border-radius: 999px; background: var(--accent); color: var(--accent-ink); font-size: 0.72rem; font-weight: 600; letter-spacing: 0.02em; }
 .card-feature, .industry-card-featured { border-color: var(--accent); box-shadow: var(--shadow-card);
@@ -1620,10 +1603,6 @@ main section[id] { scroll-margin-top: calc(var(--header-h) + 0.75rem); }
 
 
 /* === restructure 2026-11-30 === */
-/* Shorter menu: show the phone again at 1280–1439. */
-@media (min-width: 1280px) and (max-width: 1439px) {
-  .header-phone { display: inline !important; }
-}
 .nav-drop-list a { white-space: normal; }
 @media (max-width: 1099px) {
   .nav-drop { border-bottom: 1px solid var(--border); }

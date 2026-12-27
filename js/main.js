@@ -55,7 +55,7 @@
       data.set("message", "[" + parts.join(" | ") + "]\n\n" + (userMsg || "(без комментария)"));
     }
     // Фиксируем факт и редакцию согласия, чтобы в письме-заявке было подтверждение его получения
-    data.set("consent", "Согласие на обработку ПД дано (редакция от 05.12.2026, https://marktechdev.ru/soglasie.html)");
+    data.set("consent", "Согласие на обработку ПД дано (редакция от 27.12.2026, https://marktechdev.ru/soglasie.html)");
     var fallback = "Не удалось отправить заявку. Напишите нам на info@marktechdev.ru — свяжемся с вами.";
     fetch(form.action, { method: "POST", mode: "cors", credentials: "omit", headers: { "Accept": "application/json" }, body: data })
       .then(function (r) {
@@ -299,7 +299,7 @@
       consent: data.get("consent") ? true : false,
       website: String(data.get("website") || "")
     };
-    var fallback = "Не удалось отправить заявку. Напишите нам на info@marktechdev.ru или позвоните — передадим доступ к демо.";
+    var fallback = "Не удалось отправить заявку. Напишите нам на info@marktechdev.ru — передадим доступ к демо.";
     fetch(form.action, { method: "POST", mode: "cors", credentials: "omit", headers: { "Content-Type": "application/json", "Accept": "application/json" }, body: JSON.stringify(payload) })
       .then(function (r) {
         return r.json().catch(function () { return {}; }).then(function (j) { return { ok: r.ok && j.ok === true, j: j }; });
