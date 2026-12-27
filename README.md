@@ -9,7 +9,7 @@
 | Домен сайта | `index.html` (canonical, Open Graph, Twitter, JSON-LD), `privacy.html`, `robots.txt`, `sitemap.xml` | Указан `https://marktechdev.ru` |
 | Приём заявок | Форма `#lead-form` в `index.html`: атрибуты `action` и `data-endpoint` | Заглушка Formspree `YOUR_FORM_ID`. Пока при отправке открывается письмо на `yumarkachev@yandex.ru` |
 
-Контактная почта на сайте: `yumarkachev@yandex.ru`. Телефон компании не публикуется. Посетитель в форме может оставить свой телефон или email.
+Контактная почта на сайте: `info@marktechdev.ru`. Телефон компании и Telegram временно не публикуются. Посетитель в форме может оставить свой телефон или email.
 
 ## Публикация на marktechdev.ru
 
